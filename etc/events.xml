@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @category    Bugnatics
+ * @package     Bugnatics_AjaxShoppingCartUpdate
+ * @copyright   Copyright (c) 2026 Bugnatics
+ * @author      tech@bugnatics.com
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="layout_generate_blocks_after">
+        <observer name="ce_set_template" instance="Bugnatics\AjaxShoppingCartUpdate\Observer\SetTemplate" />
+    </event>
+</config>

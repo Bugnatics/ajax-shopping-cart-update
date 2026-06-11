@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @category    Bugnatics
+ * @package     Bugnatics_AjaxShoppingCartUpdate
+ * @copyright   Copyright (c) 2026 Bugnatics
+ * @author      tech@bugnatics.com
+ */
+ -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Bugnatics_AjaxShoppingCartUpdate:etc/system_file.xsd">
+    <system>
+        <tab id="bugnatics" translate="label" sortOrder="400">
+            <label>Bugnatics</label>
+        </tab>
+        <section id="ajaxShoppingCartUpdate" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Ajax Shopping Cart Update</label>
+            <tab>bugnatics</tab>
+            <resource>Bugnatics_AjaxShoppingCartUpdate::ajaxShoppingCartUpdateConfig</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>AJAX Shopping Cart Update</label>
+                <field id="isEnableDisable" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
